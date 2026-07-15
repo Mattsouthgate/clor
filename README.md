@@ -26,7 +26,7 @@
 |-------------------------|-------------|
 | `clor --pick`           | Interactive picker (fzf) – choose any OpenRouter model |
 | `clor --model deepseek/deepseek-chat` | Launch a specific model directly |
-| `clor` (no args)        | Opens picker, `openrouter/free` |
+| `clor` (no args)        | Defaults to `openrouter/free` |
 
 ## Features
 
