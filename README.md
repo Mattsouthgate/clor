@@ -22,13 +22,11 @@
 
 ## Usage
 
-| Command | Description |
-|---------|-------------|
-| `clor --pick` | Interactive picker (fzf) – choose any OpenRouter model |
+| Command                 | Description |
+|-------------------------|-------------|
+| `clor --pick`           | Interactive picker (fzf) – choose any OpenRouter model |
 | `clor --model deepseek/deepseek-chat` | Launch a specific model directly |
-| `clor` (no args) | Opens picker, equivalent to `clor --pick` |
-
-All sessions are automatically named `clor-<model-id>` and show a blue tmux status bar.
+| `clor` (no args)        | Opens picker, `openrouter/free` |
 
 ## Features
 
@@ -42,7 +40,7 @@ All sessions are automatically named `clor-<model-id>` and show a blue tmux stat
 - `curl`, `jq`, `fzf` – install via:  
   ```bash
   sudo apt install jq fzf curl
-  ```
+  ```  
 - Requires an **OpenRouter API key**.
 
 ## License
